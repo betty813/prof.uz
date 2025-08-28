@@ -12,6 +12,7 @@ def register(request):
         last_name = request.POST.get("last_name")
         email = request.POST.get("email")
         password = request.POST.get("password")
+        password2=request.POST.get("password2")
 
         region = request.POST.get("region")
         district = request.POST.get("district")
@@ -20,6 +21,9 @@ def register(request):
         grade_code = request.POST.get("grade_code")
 
         if User.objects.filter(username=username).exists():
+            return redirect("register")
+        
+        if password!=password2:
             return redirect("register")
 
         user = User.objects.create_user(
