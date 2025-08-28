@@ -1,6 +1,7 @@
 from django.db import models
-from core.models import BaseModel
-from users.models import User
+from apps.core.models import BaseModel
+from django.contrib.auth.models import User
+from django.conf import settings
 
 class ResumeTemplate(BaseModel):
     name = models.CharField(max_length=255)

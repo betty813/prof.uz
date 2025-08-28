@@ -1,7 +1,8 @@
 from django.db import models
-from core.models import BaseModel
-from users.models import User
-from professions.models import Profession
+from apps.core.models import BaseModel
+from apps.professions.models import Profession
+from django.contrib.auth.models import User
+from django.conf import settings
 
 class Assessment(BaseModel):
     slug = models.SlugField(max_length=180, unique=True)

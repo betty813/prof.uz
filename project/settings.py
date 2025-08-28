@@ -28,14 +28,14 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     "modeltranslation",   
-    'core',
-    'professions',
-    'videos',
-    'resume',
-    'tests',
-    'users',
-    'contacts',
-    'calculator',
+    'apps.core',
+    'apps.professions',
+    'apps.videos', 
+    'apps.tests',
+    'apps.users',
+    'apps.resume',
+    'apps.contacts',
+    'apps.calculator',
 ]
 
 MIDDLEWARE = [
@@ -77,6 +77,8 @@ TEMPLATES = [
         },
     },
 ]
+
+
 
 WSGI_APPLICATION = 'project.wsgi.application'
 

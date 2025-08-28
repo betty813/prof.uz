@@ -1,5 +1,5 @@
 from django.db import models
-from core.models import BaseModel
+from apps.core.models import BaseModel
 
 class ContactInfo(BaseModel):
     phone = models.CharField(max_length=50, blank=True)

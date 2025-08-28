@@ -1,7 +1,7 @@
 
 from django.db import models
-from core.models import BaseModel
-from professions.models import Profession
+from apps.core.models import BaseModel
+from apps.professions.models import Profession
 
 class Subject(BaseModel):
     name = models.CharField(max_length=200)
